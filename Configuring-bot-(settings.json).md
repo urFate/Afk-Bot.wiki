@@ -1,0 +1,1 @@
+Welcome to Afk-Bot wiki! See pages about config parameters.
