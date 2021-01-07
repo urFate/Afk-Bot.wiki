@@ -34,7 +34,7 @@ _After joining, the bot will move. If necessary, sneaking._
 
 > Sneak - Bot will be sneak after join.
 
-##Others
+## Others
 
 > Chat log - Send in console chat messages.
 
