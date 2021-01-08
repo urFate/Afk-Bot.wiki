@@ -1,9 +1,11 @@
 # Settings.json parameters reference
 
+_Some features contains "enabled" parameters._
 ## Bot account
+`IMPORTANT: Keep "Password" and "Type" fields empty if you using offline account!`
 > Username - Email of bot account. If you using offline account enter bot username.
 
-> Password - Password of bot account. Keep this field empty if using offline account.
+> Password - Password of bot account.
 
 > Type - Type of the account. (Mojang/Microsoft)
 
@@ -19,10 +21,7 @@ _Where will the bot go after join?_
 
 > X, Y, Z - Target block coordinates.
 
-***
-
 # Utils
-_Various additional options for the bot._
 
 ## Auto auth
 _After joining, the bot will send `/register` and `/login` commands_
