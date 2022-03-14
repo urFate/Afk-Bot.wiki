@@ -14,7 +14,7 @@ _Some features contains "enabled" parameters._
 
 > Post - Target server port
 
-> Version - Target server version. Supported versions: `1.8 - 1.17.1 `
+> Version - Target server version. Supported versions: `1.8 - 1.18.2 `
 
 ## Position
 _Where will the bot go after join?_
@@ -47,3 +47,5 @@ _Send messages once or cyclically after join_
 > Chat log - Send in console chat messages
 
 > Auto reconnect - Auto reconnect if bot disconnected
+
+> Auto reconnect delay - bot reconnect delay in miliseconds
