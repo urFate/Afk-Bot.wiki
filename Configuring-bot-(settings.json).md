@@ -12,9 +12,9 @@ _Some features contains "enabled" parameters._
 ## Server credentials
 > IP - Target server ip
 
-> Post - Target server port
+> Port - Target server port
 
-> Version - Target server version. Supported versions: `1.8 - 1.18.2 `
+> Version - Target server version. Supported versions: `1.8 - 1.19.3 `
 
 ## Position
 _Where will the bot go after join?_
