@@ -29,9 +29,17 @@ _After joining, the bot will send `/register` and `/login` commands_
 > Password - Bot auth password
 
 ## Anti AFK
-_After joining, the bot will move. If necessary, sneaking_
+_After joining, the bot will do things to simulate player behaviour_
 
 > Sneak - Bot will be sneak after join
+
+> Jump - Bot will jump all the time
+
+> Hit - Bot will hitting by the hand
+
+> Rotate - Bot will rotate in yaw axis
+
+> Circle walk - Bot will walk circularry in specified radius
 
 ## Chat Messages
 _Send messages once or cyclically after join_
