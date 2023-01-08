@@ -10,11 +10,11 @@ _Some features contains "enabled" parameters._
 > Type - Type of the account (Mojang/Microsoft)
 
 ## Server credentials
-> IP - Target server ip
+> IP - Youtopia212.aternos.me
 
-> Port - Target server port
+> Port - 31818
 
-> Version - Target server version. Supported versions: `1.8 - 1.19.3 `
+> Version - Target server version. Supported versions: `1.8 - 1.19.51 `
 
 ## Position
 _Where will the bot go after join?_
