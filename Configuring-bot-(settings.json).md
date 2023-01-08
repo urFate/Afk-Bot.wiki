@@ -3,13 +3,11 @@
 _Some features contains "enabled" parameters._
 ## Bot account
 `IMPORTANT: Keep "Password" and "Type" fields empty if you using offline account!`
-> Username - georgedragan569@gmail.com
+> Username - Email of bot account (If you using offline account enter bot username)
 
-> Password - GeorgeDragan2009
+> Password - Password of bot account
 
-> Type - georgedragan569@gmail.com 
-DraganGeorge20091
-
+> Type - Type of the account (Mojang/Microsoft)
 
 ## Server credentials
 > IP - Youtopia212.aternos.me
